@@ -23,7 +23,7 @@ Al ser una bade de datos no Sql se usa colecciones a modo de tablas en las que s
 >  echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/8.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list<br>
 
 3. Luego actualizamos los paquetes con el siquiente comando <br>
-
+![im1](https://github.com/PlataformasWeb-P-AA2025/consulta-01-Soffivp/blob/main/imagen/1.png)
 
 ***
 
@@ -32,9 +32,11 @@ Al ser una bade de datos no Sql se usa colecciones a modo de tablas en las que s
 4. Una vez instalado MongoDB estamos listos para instalar su servidor, con el siguiente código se puede instalar la ultima version disponile.<br>
 
 
+
 ***
 
 >  sudo apt-get install -y mongodb-org<br>
+![im1](https://github.com/PlataformasWeb-P-AA2025/consulta-01-Soffivp/blob/main/imagen/3.png)
 
 ## Iniciar MongoDB
 Para iniciar el servicio de Mongo usamos el siguiente código  <br>
@@ -56,6 +58,9 @@ Para saber si esta corriendo y verificar que todos este funcionando correctament
 ***
 
 >  mongosh<br>
+![im1](https://github.com/PlataformasWeb-P-AA2025/consulta-01-Soffivp/blob/main/imagen/3.png)
+
+
 
 
 
