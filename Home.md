@@ -36,7 +36,7 @@ Al ser una bade de datos no Sql se usa colecciones a modo de tablas en las que s
 ***
 
 >  sudo apt-get install -y mongodb-org<br>
-![im1](https://github.com/PlataformasWeb-P-AA2025/consulta-01-Soffivp/blob/main/imagen/3.png)
+![im1](https://github.com/PlataformasWeb-P-AA2025/consulta-01-Soffivp/blob/main/imagen/1.png)
 
 ## Iniciar MongoDB
 Para iniciar el servicio de Mongo usamos el siguiente código  <br>
