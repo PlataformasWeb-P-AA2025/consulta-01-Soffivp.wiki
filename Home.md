@@ -23,7 +23,7 @@ Al ser una bade de datos no Sql se usa colecciones a modo de tablas en las que s
 >  echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/8.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list<br>
 
 3. Luego actualizamos los paquetes con el siquiente comando <br>
-![im1](https://github.com/PlataformasWeb-P-AA2025/consulta-01-Soffivp/blob/main/imagen/1.png)
+![im1](https://github.com/PlataformasWeb-P-AA2025/consulta-01-Soffivp/blob/main/imagen/2.png)
 
 ***
 
